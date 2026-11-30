@@ -3,15 +3,15 @@
   "connected": true,
   "status": "CONNECTED",
   "period": {
-    "bgn_de": "20261122",
-    "end_de": "20261129"
+    "bgn_de": "20261123",
+    "end_de": "20261130"
   },
   "manufacturing_only": true,
   "posco_relevance_only": true,
   "summary": {
     "filtered_disclosures": 1,
-    "excluded_disclosures": 41,
-    "raw_disclosures": 5232,
+    "excluded_disclosures": 50,
+    "raw_disclosures": 5879,
     "industry_counts": {
       "AUTOMOTIVE": 0,
       "SHIPBUILDING": 0,
@@ -23,7 +23,7 @@
     },
     "top_companies": [
       {
-        "corp_name": "금호건설",
+        "corp_name": "현대건설",
         "count": 1
       }
     ],
@@ -45,12 +45,12 @@
       ],
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
-      "corp_name": "금호건설",
-      "report_name": "단일판매ㆍ공급계약체결              ",
+      "corp_name": "현대건설",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
       "remarks": "유",
-      "receipt_no": "20261127801069",
-      "receipt_date": "20261127",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801069",
+      "receipt_no": "20261130800330",
+      "receipt_date": "20261130",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
       "relevance_decision": "KEEP_DATA",
       "relevance_reason_code": "STRATEGIC_PHYSICAL_CHANGE",
       "matched_evidence": [

@@ -6,18 +6,18 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261127801069",
-      "receipt_date": "20261127",
-      "filer_name": "금호건설",
+      "corp_code": "00164478",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "receipt_no": "20261130800330",
+      "receipt_date": "20261130",
+      "filer_name": "현대건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801069",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800330",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -28,22 +28,23 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자율공시)               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     }
   ],
   "total_count": 1,
-  "evaluated_count": 42,
+  "evaluated_count": 51,
   "kept_count": 1,
-  "excluded_count": 41,
+  "excluded_count": 50,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 34,
-    "OWNERSHIP_ONLY": 7
+    "PHYSICAL_CHANGE_NOT_FOUND": 45,
+    "OWNERSHIP_ONLY": 4,
+    "GOVERNANCE_ONLY": 1
   },
-  "raw_total_count": 5232,
+  "raw_total_count": 5879,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -79,7 +80,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261122",
-    "end_de": "20261129"
+    "bgn_de": "20261123",
+    "end_de": "20261130"
   }
 }
