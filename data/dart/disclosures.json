@@ -6,46 +6,74 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00153861",
-      "corp_name": "태영건설",
-      "stock_code": "009410",
-      "report_name": "특수관계인으로부터채무인수",
-      "receipt_no": "20261201000241",
-      "receipt_date": "20261201",
-      "filer_name": "태영건설",
-      "remarks": "공",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
+      "corp_code": "00648721",
+      "corp_name": "SNT에너지",
+      "stock_code": "100840",
+      "report_name": "주요사항보고서(자기주식취득신탁계약해지결정)",
+      "receipt_no": "20261202000353",
+      "receipt_date": "20261202",
+      "filer_name": "SNT에너지",
+      "remarks": "",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000241",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000353",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
         "matched_evidence": [
-          "인수"
+          "계약해지"
         ],
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "특수관계인으로부터채무인수 공",
+        "evidence_text": "주요사항보고서(자기주식취득신탁계약해지결정)",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00106313",
+      "corp_name": "금호건설",
+      "stock_code": "002990",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261202800469",
+      "receipt_date": "20261202",
+      "filer_name": "금호건설",
+      "remarks": "유",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800469",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     }
   ],
-  "total_count": 1,
-  "evaluated_count": 40,
-  "kept_count": 1,
-  "excluded_count": 39,
+  "total_count": 2,
+  "evaluated_count": 20,
+  "kept_count": 2,
+  "excluded_count": 18,
   "non_target_issuer_count": 1,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 19,
-    "OWNERSHIP_ONLY": 17,
+    "OWNERSHIP_ONLY": 10,
+    "IR_CONTENT_MISSING": 1,
     "NON_TARGET_ISSUER": 1,
-    "FINANCING_PURPOSE_UNKNOWN": 1,
-    "ACQUISITION_PURPOSE_UNKNOWN": 1
+    "PHYSICAL_CHANGE_NOT_FOUND": 5,
+    "FINANCING_PURPOSE_UNKNOWN": 1
   },
-  "raw_total_count": 7282,
+  "raw_total_count": 7164,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -81,7 +109,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261124",
-    "end_de": "20261201"
+    "bgn_de": "20261125",
+    "end_de": "20261202"
   }
 }
