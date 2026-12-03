@@ -6,45 +6,18 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00648721",
-      "corp_name": "SNT에너지",
-      "stock_code": "100840",
-      "report_name": "주요사항보고서(자기주식취득신탁계약해지결정)",
-      "receipt_no": "20261202000353",
-      "receipt_date": "20261202",
-      "filer_name": "SNT에너지",
-      "remarks": "",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000353",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "계약해지"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주요사항보고서(자기주식취득신탁계약해지결정)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
+      "corp_code": "00124540",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
       "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261202800469",
-      "receipt_date": "20261202",
-      "filer_name": "금호건설",
+      "receipt_no": "20261203800803",
+      "receipt_date": "20261203",
+      "filer_name": "대우건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800469",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800803",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -59,21 +32,48 @@
         "body_fetched": false,
         "reevaluated_at": null
       }
+    },
+    {
+      "corp_code": "00164830",
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "report_name": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261203800468",
+      "receipt_date": "20261203",
+      "filer_name": "HD한국조선해양",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800468",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
     }
   ],
   "total_count": 2,
-  "evaluated_count": 20,
+  "evaluated_count": 23,
   "kept_count": 2,
-  "excluded_count": 18,
+  "excluded_count": 21,
   "non_target_issuer_count": 1,
   "exclusion_reasons": {
-    "OWNERSHIP_ONLY": 10,
-    "IR_CONTENT_MISSING": 1,
-    "NON_TARGET_ISSUER": 1,
-    "PHYSICAL_CHANGE_NOT_FOUND": 5,
-    "FINANCING_PURPOSE_UNKNOWN": 1
+    "PHYSICAL_CHANGE_NOT_FOUND": 13,
+    "OWNERSHIP_ONLY": 6,
+    "ACQUISITION_PURPOSE_UNKNOWN": 1,
+    "NON_TARGET_ISSUER": 1
   },
-  "raw_total_count": 7164,
+  "raw_total_count": 6873,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -109,7 +109,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261125",
-    "end_de": "20261202"
+    "bgn_de": "20261126",
+    "end_de": "20261203"
   }
 }
