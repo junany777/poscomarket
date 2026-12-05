@@ -70,7 +70,7 @@
     "OWNERSHIP_ONLY": 5,
     "PHYSICAL_CHANGE_NOT_FOUND": 4
   },
-  "raw_total_count": 6529,
+  "raw_total_count": 4340,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -106,7 +106,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261127",
-    "end_de": "20261204"
+    "bgn_de": "20261128",
+    "end_de": "20261205"
   }
 }
