@@ -6,6 +6,61 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
+      "corp_code": "01515323",
+      "corp_name": "LG에너지솔루션",
+      "stock_code": "373220",
+      "report_name": "생산중단              ",
+      "receipt_no": "20261207800244",
+      "receipt_date": "20261207",
+      "filer_name": "LG에너지솔루션",
+      "remarks": "유",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "생산중단"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "생산중단               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00648721",
+      "corp_name": "SNT에너지",
+      "stock_code": "100840",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261207800217",
+      "receipt_date": "20261207",
+      "filer_name": "SNT에너지",
+      "remarks": "유",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800217",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00106313",
       "corp_name": "금호건설",
       "stock_code": "002990",
@@ -61,16 +116,16 @@
       }
     }
   ],
-  "total_count": 2,
-  "evaluated_count": 11,
-  "kept_count": 2,
-  "excluded_count": 9,
+  "total_count": 4,
+  "evaluated_count": 18,
+  "kept_count": 4,
+  "excluded_count": 14,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
-    "OWNERSHIP_ONLY": 5,
-    "PHYSICAL_CHANGE_NOT_FOUND": 4
+    "PHYSICAL_CHANGE_NOT_FOUND": 9,
+    "OWNERSHIP_ONLY": 5
   },
-  "raw_total_count": 4340,
+  "raw_total_count": 4436,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -106,7 +161,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261129",
-    "end_de": "20261206"
+    "bgn_de": "20261130",
+    "end_de": "20261207"
   }
 }
