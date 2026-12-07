@@ -6,73 +6,18 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "01515323",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_name": "생산중단              ",
-      "receipt_no": "20261207800244",
-      "receipt_date": "20261207",
-      "filer_name": "LG에너지솔루션",
-      "remarks": "유",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "생산중단"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "생산중단               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00648721",
-      "corp_name": "SNT에너지",
-      "stock_code": "100840",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261207800217",
-      "receipt_date": "20261207",
-      "filer_name": "SNT에너지",
-      "remarks": "유",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800217",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
+      "corp_code": "00164478",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
       "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261204800729",
-      "receipt_date": "20261204",
-      "filer_name": "금호건설",
+      "receipt_no": "20261207800852",
+      "receipt_date": "20261207",
+      "filer_name": "현대건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800729",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800852",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -87,45 +32,21 @@
         "body_fetched": false,
         "reevaluated_at": null
       }
-    },
-    {
-      "corp_code": "00648721",
-      "corp_name": "SNT에너지",
-      "stock_code": "100840",
-      "report_name": "신탁계약해지결과보고서",
-      "receipt_no": "20261204000445",
-      "receipt_date": "20261204",
-      "filer_name": "SNT에너지",
-      "remarks": "",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000445",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "계약해지"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "신탁계약해지결과보고서",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
     }
   ],
-  "total_count": 4,
-  "evaluated_count": 18,
-  "kept_count": 4,
-  "excluded_count": 14,
+  "total_count": 1,
+  "evaluated_count": 24,
+  "kept_count": 1,
+  "excluded_count": 23,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 9,
-    "OWNERSHIP_ONLY": 5
+    "OWNERSHIP_ONLY": 4,
+    "PHYSICAL_IMPACT_UNKNOWN": 1,
+    "PHYSICAL_CHANGE_NOT_FOUND": 16,
+    "FINANCING_PURPOSE_UNKNOWN": 1,
+    "GOVERNANCE_ONLY": 1
   },
-  "raw_total_count": 4436,
+  "raw_total_count": 4888,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
