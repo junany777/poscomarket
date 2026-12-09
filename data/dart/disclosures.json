@@ -6,18 +6,46 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00111704",
-      "corp_name": "한화오션",
-      "stock_code": "042660",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261209800092",
+      "corp_code": "00105466",
+      "corp_name": "KCC건설",
+      "stock_code": "021320",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "receipt_no": "20261209900681",
       "receipt_date": "20261209",
-      "filer_name": "한화오션",
+      "filer_name": "KCC건설",
+      "remarks": "코",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900681",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자율공시)               코",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00163673",
+      "corp_name": "한진중공업홀딩스",
+      "stock_code": "003480",
+      "report_name": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261209800298",
+      "receipt_date": "20261209",
+      "filer_name": "한진중공업홀딩스",
       "remarks": "유",
       "industry_code": "SHIPBUILDING",
       "industry_name": "조선",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800298",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -28,109 +56,25 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261208800511",
-      "receipt_date": "20261208",
-      "filer_name": "금호건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800511",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00120030",
-      "corp_name": "GS건설",
-      "stock_code": "006360",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261208800424",
-      "receipt_date": "20261208",
-      "filer_name": "GS건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800424",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01515323",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_name": "[기재정정]생산중단              ",
-      "receipt_no": "20261208800200",
-      "receipt_date": "20261208",
-      "filer_name": "LG에너지솔루션",
-      "remarks": "유",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "생산중단"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]생산중단               유",
+        "evidence_text": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     }
   ],
-  "total_count": 4,
-  "evaluated_count": 25,
-  "kept_count": 4,
-  "excluded_count": 21,
-  "non_target_issuer_count": 1,
+  "total_count": 2,
+  "evaluated_count": 28,
+  "kept_count": 2,
+  "excluded_count": 26,
+  "non_target_issuer_count": 4,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 14,
-    "ACQUISITION_PURPOSE_UNKNOWN": 2,
-    "FINANCING_PURPOSE_UNKNOWN": 2,
-    "SECURITIES_OFFERING_ONLY": 1,
-    "PHYSICAL_IMPACT_UNKNOWN": 1,
-    "NON_TARGET_ISSUER": 1
+    "PHYSICAL_CHANGE_NOT_FOUND": 11,
+    "OWNERSHIP_ONLY": 8,
+    "NON_TARGET_ISSUER": 4,
+    "IR_CONTENT_MISSING": 1,
+    "GOVERNANCE_ONLY": 2
   },
-  "raw_total_count": 2928,
+  "raw_total_count": 3456,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
