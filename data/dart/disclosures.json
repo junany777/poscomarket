@@ -6,18 +6,45 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00124540",
-      "corp_name": "대우건설",
-      "stock_code": "047040",
+      "corp_code": "00585538",
+      "corp_name": "에스에너지",
+      "stock_code": "095910",
+      "report_name": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득              (제5회차)",
+      "receipt_no": "20261215901685",
+      "receipt_date": "20261215",
+      "filer_name": "에스에너지",
+      "remarks": "코",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901685",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "인수"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득              (제5회차) 코",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00102432",
+      "corp_name": "계룡건설산업",
+      "stock_code": "013580",
       "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261214800962",
-      "receipt_date": "20261214",
-      "filer_name": "대우건설",
+      "receipt_no": "20261215801611",
+      "receipt_date": "20261215",
+      "filer_name": "계룡건설산업",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800962",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801611",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -34,18 +61,18 @@
       }
     },
     {
-      "corp_code": "00102432",
-      "corp_name": "계룡건설산업",
-      "stock_code": "013580",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261214800716",
-      "receipt_date": "20261214",
-      "filer_name": "계룡건설산업",
+      "corp_code": "00153861",
+      "corp_name": "태영건설",
+      "stock_code": "009410",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261215801480",
+      "receipt_date": "20261215",
+      "filer_name": "태영건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800716",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801480",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -56,23 +83,23 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     }
   ],
-  "total_count": 2,
-  "evaluated_count": 12,
-  "kept_count": 2,
-  "excluded_count": 10,
+  "total_count": 3,
+  "evaluated_count": 15,
+  "kept_count": 3,
+  "excluded_count": 12,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 8,
-    "OWNERSHIP_ONLY": 1,
-    "PHYSICAL_IMPACT_UNKNOWN": 1
+    "ACQUISITION_PURPOSE_UNKNOWN": 1,
+    "PHYSICAL_CHANGE_NOT_FOUND": 10,
+    "OWNERSHIP_ONLY": 1
   },
-  "raw_total_count": 4682,
+  "raw_total_count": 5579,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -108,7 +135,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261207",
-    "end_de": "20261214"
+    "bgn_de": "20261208",
+    "end_de": "20261215"
   }
 }
