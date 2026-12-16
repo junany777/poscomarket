@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "corp_code": "00130763",
-      "corp_name": "서울반도체",
-      "stock_code": "046890",
+      "corp_code": "00162072",
+      "corp_name": "한신기계공업",
+      "stock_code": "011700",
       "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216900665",
+      "receipt_no": "20261216801886",
       "receipt_date": "20261216",
-      "filer_name": "서울반도체",
-      "remarks": "코",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
+      "filer_name": "한신기계공업",
+      "remarks": "유",
+      "industry_code": "MACHINERY",
+      "industry_name": "기계",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900665",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801886",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -29,74 +29,47 @@
       }
     },
     {
-      "corp_code": "00137997",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_name": "투자설명서(일괄신고)",
-      "receipt_no": "20261216000141",
+      "corp_code": "00585538",
+      "corp_name": "에스에너지",
+      "stock_code": "095910",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_no": "20261216000444",
       "receipt_date": "20261216",
-      "filer_name": "현대차증권",
+      "filer_name": "홍성민",
       "remarks": "",
-      "industry_code": "AUTOMOTIVE",
-      "industry_name": "자동차",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000141",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "투자설명서(일괄신고)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00137997",
-      "corp_name": "현대차증권",
-      "stock_code": "001500",
-      "report_name": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-      "receipt_no": "20261216000133",
-      "receipt_date": "20261216",
-      "filer_name": "현대차증권",
-      "remarks": "",
-      "industry_code": "AUTOMOTIVE",
-      "industry_name": "자동차",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000133",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01557541",
-      "corp_name": "해드림에너지",
-      "stock_code": "0159C0",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216600500",
-      "receipt_date": "20261216",
-      "filer_name": "해드림에너지",
-      "remarks": "넥",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216600500",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000444",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "OWNERSHIP_ONLY",
+        "matched_evidence": [
+          "주식등의대량보유상황보고서"
+        ],
+        "missing_evidence": [
+          "생산·설비·프로젝트 변화"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주식등의대량보유상황보고서(일반)",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00160843",
+      "corp_name": "DB하이텍",
+      "stock_code": "000990",
+      "report_name": "[기재정정]특수관계인으로부터부동산매수",
+      "receipt_no": "20261216000441",
+      "receipt_date": "20261216",
+      "filer_name": "DB하이텍",
+      "remarks": "공",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000441",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -107,80 +80,24 @@
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "evidence_text": "[기재정정]특수관계인으로부터부동산매수",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00164830",
-      "corp_name": "HD한국조선해양",
-      "stock_code": "009540",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "receipt_no": "20261216800469",
+      "corp_code": "00153861",
+      "corp_name": "태영건설",
+      "stock_code": "009410",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261216801831",
       "receipt_date": "20261216",
-      "filer_name": "HD한국조선해양",
+      "filer_name": "태영건설",
       "remarks": "유",
-      "industry_code": "SHIPBUILDING",
-      "industry_name": "조선",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00186939",
-      "corp_name": "특수건설",
-      "stock_code": "026150",
-      "report_name": "[기재정정]주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216900478",
-      "receipt_date": "20261216",
-      "filer_name": "특수건설",
-      "remarks": "코",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900478",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]주주명부폐쇄기간또는기준일설정              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01390344",
-      "corp_name": "HD현대중공업",
-      "stock_code": "329180",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261216800451",
-      "receipt_date": "20261216",
-      "filer_name": "HD현대중공업",
-      "remarks": "유",
-      "industry_code": "SHIPBUILDING",
-      "industry_name": "조선",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801831",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -197,18 +114,18 @@
       }
     },
     {
-      "corp_code": "00787376",
-      "corp_name": "대성에너지",
-      "stock_code": "117580",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800314",
+      "corp_code": "00160843",
+      "corp_name": "DB하이텍",
+      "stock_code": "000990",
+      "report_name": "[기재정정]유형자산취득결정              ",
+      "receipt_no": "20261216801869",
       "receipt_date": "20261216",
-      "filer_name": "대성에너지",
+      "filer_name": "DB하이텍",
       "remarks": "유",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800314",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801869",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -219,24 +136,24 @@
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "evidence_text": "[기재정정]유형자산취득결정              ",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00787376",
-      "corp_name": "대성에너지",
-      "stock_code": "117580",
-      "report_name": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
-      "receipt_no": "20261216800331",
+      "corp_code": "01557541",
+      "corp_name": "해드림에너지",
+      "stock_code": "0159C0",
+      "report_name": "사업보고서 (2025.12)",
+      "receipt_no": "20261216000428",
       "receipt_date": "20261216",
-      "filer_name": "대성에너지",
-      "remarks": "유",
+      "filer_name": "해드림에너지",
+      "remarks": "",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800331",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000428",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -247,52 +164,24 @@
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정              ",
+        "evidence_text": "사업보고서 (2025.12)",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "01165155",
-      "corp_name": "모비스",
-      "stock_code": "250060",
+      "corp_code": "00100601",
+      "corp_name": "강원에너지",
+      "stock_code": "114190",
       "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216900254",
+      "receipt_no": "20261216901767",
       "receipt_date": "20261216",
-      "filer_name": "모비스",
+      "filer_name": "강원에너지",
       "remarks": "코",
-      "industry_code": "AUTOMOTIVE",
-      "industry_name": "자동차",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900254",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01515323",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800232",
-      "receipt_date": "20261216",
-      "filer_name": "LG에너지솔루션",
-      "remarks": "유",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901767",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -309,74 +198,18 @@
       }
     },
     {
-      "corp_code": "00480367",
-      "corp_name": "SK오션플랜트",
-      "stock_code": "100090",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800223",
+      "corp_code": "00105466",
+      "corp_name": "KCC건설",
+      "stock_code": "021320",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "receipt_no": "20261216901658",
       "receipt_date": "20261216",
-      "filer_name": "SK오션플랜트",
-      "remarks": "유",
+      "filer_name": "KCC건설",
+      "remarks": "코",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800223",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00115612",
-      "corp_name": "동부건설",
-      "stock_code": "005960",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800176",
-      "receipt_date": "20261216",
-      "filer_name": "동부건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800176",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01205842",
-      "corp_name": "HD건설기계",
-      "stock_code": "267270",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261216800144",
-      "receipt_date": "20261216",
-      "filer_name": "HD건설기계",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901658",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -387,80 +220,370 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자율공시)               코",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00633835",
-      "corp_name": "HJ중공업",
-      "stock_code": "097230",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800095",
+      "corp_code": "00102432",
+      "corp_name": "계룡건설산업",
+      "stock_code": "013580",
+      "report_name": "유상증자결정(종속회사의주요경영사항)              ",
+      "receipt_no": "20261216801712",
       "receipt_date": "20261216",
-      "filer_name": "HJ중공업",
+      "filer_name": "계룡건설산업",
       "remarks": "유",
-      "industry_code": "SHIPBUILDING",
-      "industry_name": "조선",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800095",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801712",
       "posco_relevance": {
         "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
+        "reason_code": "FINANCING_PURPOSE_UNKNOWN",
+        "matched_evidence": [
+          "유상증자"
+        ],
         "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
+          "시설자금",
+          "공장",
+          "증설",
+          "생산라인",
+          "신사업",
+          "인수",
+          "설비"
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "evidence_text": "유상증자결정(종속회사의주요경영사항)              ",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00111704",
-      "corp_name": "한화오션",
-      "stock_code": "042660",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800082",
+      "corp_code": "01093007",
+      "corp_name": "LS에코에너지",
+      "stock_code": "229640",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261216801586",
       "receipt_date": "20261216",
-      "filer_name": "한화오션",
-      "remarks": "유",
-      "industry_code": "SHIPBUILDING",
-      "industry_name": "조선",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800082",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00648721",
-      "corp_name": "SNT에너지",
-      "stock_code": "100840",
-      "report_name": "주주명부폐쇄기간또는기준일설정              ",
-      "receipt_no": "20261216800052",
-      "receipt_date": "20261216",
-      "filer_name": "SNT에너지",
+      "filer_name": "LS에코에너지",
       "remarks": "유",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800052",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801586",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01093007",
+      "corp_name": "LS에코에너지",
+      "stock_code": "229640",
+      "report_name": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+      "receipt_no": "20261216801592",
+      "receipt_date": "20261216",
+      "filer_name": "LS에코에너지",
+      "remarks": "유",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801592",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00153861",
+      "corp_name": "태영건설",
+      "stock_code": "009410",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261216801540",
+      "receipt_date": "20261216",
+      "filer_name": "태영건설",
+      "remarks": "유",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801540",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00153861",
+      "corp_name": "태영건설",
+      "stock_code": "009410",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_no": "20261216801535",
+      "receipt_date": "20261216",
+      "filer_name": "태영건설",
+      "remarks": "유",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801535",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01557541",
+      "corp_name": "해드림에너지",
+      "stock_code": "0159C0",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "receipt_no": "20261216000367",
+      "receipt_date": "20261216",
+      "filer_name": "박성언",
+      "remarks": "",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000367",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "OWNERSHIP_ONLY",
+        "matched_evidence": [
+          "임원ㆍ주요주주특정증권등소유상황보고서"
+        ],
+        "missing_evidence": [
+          "생산·설비·프로젝트 변화"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01557541",
+      "corp_name": "해드림에너지",
+      "stock_code": "0159C0",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "receipt_no": "20261216000363",
+      "receipt_date": "20261216",
+      "filer_name": "최경미",
+      "remarks": "",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000363",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "OWNERSHIP_ONLY",
+        "matched_evidence": [
+          "임원ㆍ주요주주특정증권등소유상황보고서"
+        ],
+        "missing_evidence": [
+          "생산·설비·프로젝트 변화"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00579980",
+      "corp_name": "아이티엠반도체",
+      "stock_code": "084850",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_no": "20261216901532",
+      "receipt_date": "20261216",
+      "filer_name": "아이티엠반도체",
+      "remarks": "코",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901532",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01557541",
+      "corp_name": "해드림에너지",
+      "stock_code": "0159C0",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_no": "20261216000362",
+      "receipt_date": "20261216",
+      "filer_name": "최경미",
+      "remarks": "",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000362",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "OWNERSHIP_ONLY",
+        "matched_evidence": [
+          "주식등의대량보유상황보고서"
+        ],
+        "missing_evidence": [
+          "생산·설비·프로젝트 변화"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주식등의대량보유상황보고서(일반)",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00579980",
+      "corp_name": "아이티엠반도체",
+      "stock_code": "084850",
+      "report_name": "타인에대한채무보증결정              ",
+      "receipt_no": "20261216901526",
+      "receipt_date": "20261216",
+      "filer_name": "아이티엠반도체",
+      "remarks": "코",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901526",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "타인에대한채무보증결정              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00234227",
+      "corp_name": "유진로봇",
+      "stock_code": "056080",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_no": "20261216901502",
+      "receipt_date": "20261216",
+      "filer_name": "유진로봇",
+      "remarks": "코",
+      "industry_code": "MACHINERY",
+      "industry_name": "기계",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901502",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00415628",
+      "corp_name": "세진중공업",
+      "stock_code": "075580",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_no": "20261216801415",
+      "receipt_date": "20261216",
+      "filer_name": "세진중공업",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801415",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "주주명부폐쇄기간또는기준일설정              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01359815",
+      "corp_name": "한울반도체",
+      "stock_code": "320000",
+      "report_name": "주주명부폐쇄기간또는기준일설정              ",
+      "receipt_no": "20261216901421",
+      "receipt_date": "20261216",
+      "filer_name": "한울반도체",
+      "remarks": "코",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901421",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -477,5 +600,5 @@
       }
     }
   ],
-  "evaluated_count": 17
+  "evaluated_count": 21
 }
