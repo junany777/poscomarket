@@ -6,45 +6,46 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
-      "corp_code": "00585538",
-      "corp_name": "에스에너지",
-      "stock_code": "095910",
-      "report_name": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득              (제5회차)",
-      "receipt_no": "20261215901685",
-      "receipt_date": "20261215",
-      "filer_name": "에스에너지",
-      "remarks": "코",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
+      "corp_code": "00164830",
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261216800469",
+      "receipt_date": "20261216",
+      "filer_name": "HD한국조선해양",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901685",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
         "matched_evidence": [
-          "인수"
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
         ],
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득              (제5회차) 코",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00102432",
-      "corp_name": "계룡건설산업",
-      "stock_code": "013580",
+      "corp_code": "01390344",
+      "corp_name": "HD현대중공업",
+      "stock_code": "329180",
       "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261215801611",
-      "receipt_date": "20261215",
-      "filer_name": "계룡건설산업",
+      "receipt_no": "20261216800451",
+      "receipt_date": "20261216",
+      "filer_name": "HD현대중공업",
       "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801611",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -61,18 +62,18 @@
       }
     },
     {
-      "corp_code": "00153861",
-      "corp_name": "태영건설",
-      "stock_code": "009410",
+      "corp_code": "01205842",
+      "corp_name": "HD건설기계",
+      "stock_code": "267270",
       "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261215801480",
-      "receipt_date": "20261215",
-      "filer_name": "태영건설",
+      "receipt_no": "20261216800144",
+      "receipt_date": "20261216",
+      "filer_name": "HD건설기계",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801480",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -90,16 +91,14 @@
     }
   ],
   "total_count": 3,
-  "evaluated_count": 15,
+  "evaluated_count": 17,
   "kept_count": 3,
-  "excluded_count": 12,
+  "excluded_count": 14,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
-    "ACQUISITION_PURPOSE_UNKNOWN": 1,
-    "PHYSICAL_CHANGE_NOT_FOUND": 10,
-    "OWNERSHIP_ONLY": 1
+    "PHYSICAL_CHANGE_NOT_FOUND": 14
   },
-  "raw_total_count": 5579,
+  "raw_total_count": 5611,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -135,7 +134,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261208",
-    "end_de": "20261215"
+    "bgn_de": "20261209",
+    "end_de": "20261216"
   }
 }

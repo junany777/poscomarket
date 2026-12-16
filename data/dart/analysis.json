@@ -3,43 +3,43 @@
   "connected": true,
   "status": "CONNECTED",
   "period": {
-    "bgn_de": "20261208",
-    "end_de": "20261215"
+    "bgn_de": "20261209",
+    "end_de": "20261216"
   },
   "manufacturing_only": true,
   "posco_relevance_only": true,
   "summary": {
     "filtered_disclosures": 3,
-    "excluded_disclosures": 12,
-    "raw_disclosures": 5579,
+    "excluded_disclosures": 14,
+    "raw_disclosures": 5611,
     "industry_counts": {
       "AUTOMOTIVE": 0,
-      "SHIPBUILDING": 0,
-      "CONSTRUCTION": 2,
-      "ENERGY": 1,
+      "SHIPBUILDING": 2,
+      "CONSTRUCTION": 1,
+      "ENERGY": 0,
       "HOME_APPLIANCE": 0,
       "MACHINERY": 0,
       "SEMICONDUCTOR": 0
     },
     "top_companies": [
       {
-        "corp_name": "에스에너지",
+        "corp_name": "HD한국조선해양",
         "count": 1
       },
       {
-        "corp_name": "계룡건설산업",
+        "corp_name": "HD현대중공업",
         "count": 1
       },
       {
-        "corp_name": "태영건설",
+        "corp_name": "HD건설기계",
         "count": 1
       }
     ],
     "signal_counts": {
       "CAPEX": 0,
-      "CONTRACT": 2,
+      "CONTRACT": 3,
       "CORPORATE_ACTION": 1,
-      "FINANCING": 1,
+      "FINANCING": 0,
       "GOVERNANCE": 0
     },
     "high_priority_signals": 0,
@@ -47,23 +47,24 @@
   },
   "signals": [
     {
-      "score": 80,
+      "score": 65,
       "signal_types": [
-        "CORPORATE_ACTION",
-        "FINANCING"
+        "CONTRACT",
+        "CORPORATE_ACTION"
       ],
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "corp_name": "에스에너지",
-      "report_name": "신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득              (제5회차)",
-      "remarks": "코",
-      "receipt_no": "20261215901685",
-      "receipt_date": "20261215",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901685",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "corp_name": "HD한국조선해양",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "remarks": "유",
+      "receipt_no": "20261216800469",
+      "receipt_date": "20261216",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800469",
       "relevance_decision": "KEEP_DATA",
       "relevance_reason_code": "STRATEGIC_PHYSICAL_CHANGE",
       "matched_evidence": [
-        "인수"
+        "단일판매ㆍ공급계약체결",
+        "공급계약"
       ],
       "reevaluation_required": false,
       "knowledge_route": {
@@ -77,11 +78,10 @@
         "product_candidates": [],
         "unavailable_product_families": [],
         "route_reason": "UNKNOWN / UNKNOWN / 공시 원문에서 적용처·부품·사양 확인",
-        "signal_label": "기업행위·자금조달",
-        "strategy_statement": "기업행위가 사업 포트폴리오와 고객 전략 변화로 이어지는지 확인 / 자금조달 목적이 성장 투자·재무 보완 중 어디에 해당하는지 구분",
+        "signal_label": "계약·수주·기업행위",
+        "strategy_statement": "계약·수주가 신규 프로젝트와 공급망 진입 기회로 이어지는지 확인 / 기업행위가 사업 포트폴리오와 고객 전략 변화로 이어지는지 확인",
         "industry_hypotheses": [
-          "API_STEEL",
-          "OFFSHORE_PLATE"
+          "SHIPBUILDING_PLATE"
         ],
         "router_sources": [
           "knowledge/posco/index.md",
@@ -101,14 +101,14 @@
       "signal_types": [
         "CONTRACT"
       ],
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "corp_name": "계룡건설산업",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "corp_name": "HD현대중공업",
       "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
       "remarks": "유",
-      "receipt_no": "20261215801611",
-      "receipt_date": "20261215",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801611",
+      "receipt_no": "20261216800451",
+      "receipt_date": "20261216",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800451",
       "relevance_decision": "KEEP_DATA",
       "relevance_reason_code": "STRATEGIC_PHYSICAL_CHANGE",
       "matched_evidence": [
@@ -130,8 +130,7 @@
         "signal_label": "계약·수주",
         "strategy_statement": "계약·수주가 신규 프로젝트와 공급망 진입 기회로 이어지는지 확인",
         "industry_hypotheses": [
-          "CONSTRUCTION_PLATE",
-          "GALVANIZED_STEEL"
+          "SHIPBUILDING_PLATE"
         ],
         "router_sources": [
           "knowledge/posco/index.md",
@@ -153,12 +152,12 @@
       ],
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
-      "corp_name": "태영건설",
+      "corp_name": "HD건설기계",
       "report_name": "단일판매ㆍ공급계약체결              ",
       "remarks": "유",
-      "receipt_no": "20261215801480",
-      "receipt_date": "20261215",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801480",
+      "receipt_no": "20261216800144",
+      "receipt_date": "20261216",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800144",
       "relevance_decision": "KEEP_DATA",
       "relevance_reason_code": "STRATEGIC_PHYSICAL_CHANGE",
       "matched_evidence": [
