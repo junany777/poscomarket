@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "corp_code": "00104500",
+      "corp_name": "KB자산운용",
+      "stock_code": "",
+      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
+      "receipt_no": "20261211000218",
+      "receipt_date": "20261211",
+      "filer_name": "KB자산운용",
+      "remarks": "",
+      "industry_code": null,
+      "industry_name": null,
+      "manufacturing_relevant": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000218",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "NON_TARGET_ISSUER",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "대상 산업 공시 주체"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00104500",
+      "corp_name": "KB자산운용",
+      "stock_code": "",
+      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
+      "receipt_no": "20261211000221",
+      "receipt_date": "20261211",
+      "filer_name": "KB자산운용",
+      "remarks": "",
+      "industry_code": null,
+      "industry_name": null,
+      "manufacturing_relevant": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000221",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "NON_TARGET_ISSUER",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "대상 산업 공시 주체"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00104500",
+      "corp_name": "KB자산운용",
+      "stock_code": "",
+      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
+      "receipt_no": "20261211000223",
+      "receipt_date": "20261211",
+      "filer_name": "KB자산운용",
+      "remarks": "",
+      "industry_code": null,
+      "industry_name": null,
+      "manufacturing_relevant": false,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000223",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "NON_TARGET_ISSUER",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "대상 산업 공시 주체"
+        ],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00131799",
       "corp_name": "에스케이에코플랜트",
       "stock_code": "",
@@ -516,5 +597,5 @@
       }
     }
   ],
-  "evaluated_count": 18
+  "evaluated_count": 21
 }
