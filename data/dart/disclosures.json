@@ -6,6 +6,117 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
+      "corp_code": "00124540",
+      "corp_name": "대우건설",
+      "stock_code": "047040",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800254",
+      "receipt_date": "20261218",
+      "filer_name": "대우건설",
+      "remarks": "유",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800254",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00633835",
+      "corp_name": "HJ중공업",
+      "stock_code": "097230",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800212",
+      "receipt_date": "20261218",
+      "filer_name": "HJ중공업",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00164788",
+      "corp_name": "현대모비스",
+      "stock_code": "012330",
+      "report_name": "[기재정정]주요사항보고서(회사분할결정)",
+      "receipt_no": "20261218000022",
+      "receipt_date": "20261218",
+      "filer_name": "현대모비스",
+      "remarks": "",
+      "industry_code": "AUTOMOTIVE",
+      "industry_name": "자동차",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "분할"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]주요사항보고서(회사분할결정)",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00648721",
+      "corp_name": "SNT에너지",
+      "stock_code": "100840",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800093",
+      "receipt_date": "20261218",
+      "filer_name": "SNT에너지",
+      "remarks": "유",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800093",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00164478",
       "corp_name": "현대건설",
       "stock_code": "000720",
@@ -258,19 +369,19 @@
       }
     }
   ],
-  "total_count": 9,
-  "evaluated_count": 21,
-  "kept_count": 9,
-  "excluded_count": 12,
-  "non_target_issuer_count": 3,
+  "total_count": 13,
+  "evaluated_count": 30,
+  "kept_count": 13,
+  "excluded_count": 17,
+  "non_target_issuer_count": 6,
   "exclusion_reasons": {
-    "NON_TARGET_ISSUER": 3,
     "PHYSICAL_CHANGE_NOT_FOUND": 4,
-    "OWNERSHIP_ONLY": 3,
-    "FINANCING_PURPOSE_UNKNOWN": 1,
-    "GOVERNANCE_ONLY": 1
+    "GOVERNANCE_ONLY": 2,
+    "OWNERSHIP_ONLY": 4,
+    "NON_TARGET_ISSUER": 6,
+    "FINANCING_PURPOSE_UNKNOWN": 1
   },
-  "raw_total_count": 6999,
+  "raw_total_count": 6113,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -306,7 +417,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261210",
-    "end_de": "20261217"
+    "bgn_de": "20261211",
+    "end_de": "20261218"
   }
 }
