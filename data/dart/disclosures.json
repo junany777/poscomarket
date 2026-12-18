@@ -6,6 +6,34 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
+      "corp_code": "00153861",
+      "corp_name": "태영건설",
+      "stock_code": "009410",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218801015",
+      "receipt_date": "20261218",
+      "filer_name": "태영건설",
+      "remarks": "유",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218801015",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00102432",
       "corp_name": "계룡건설산업",
       "stock_code": "013580",
@@ -286,18 +314,17 @@
       }
     }
   ],
-  "total_count": 10,
-  "evaluated_count": 21,
-  "kept_count": 10,
-  "excluded_count": 11,
+  "total_count": 11,
+  "evaluated_count": 20,
+  "kept_count": 11,
+  "excluded_count": 9,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
     "OWNERSHIP_ONLY": 3,
-    "PHYSICAL_CHANGE_NOT_FOUND": 6,
-    "FINANCING_PURPOSE_UNKNOWN": 1,
-    "GOVERNANCE_ONLY": 1
+    "PHYSICAL_CHANGE_NOT_FOUND": 5,
+    "FINANCING_PURPOSE_UNKNOWN": 1
   },
-  "raw_total_count": 6636,
+  "raw_total_count": 6649,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
