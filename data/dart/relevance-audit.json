@@ -1,46 +1,47 @@
 {
   "items": [
     {
-      "corp_code": "00683450",
-      "corp_name": "평택에너지앤파워",
-      "stock_code": "",
-      "report_name": "약관에의한금융거래시계열금융회사의거래상대방의공시",
-      "receipt_no": "20261218000110",
+      "corp_code": "00126380",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_no": "20261218000460",
       "receipt_date": "20261218",
-      "filer_name": "평택에너지앤파워",
-      "remarks": "공",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
+      "filer_name": "삼성물산",
+      "remarks": "",
+      "industry_code": "HOME_APPLIANCE",
+      "industry_name": "가전",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000110",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
       "posco_relevance": {
         "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
+        "reason_code": "OWNERSHIP_ONLY",
+        "matched_evidence": [
+          "주식등의대량보유상황보고서"
         ],
-        "reevaluation_required": true,
+        "missing_evidence": [
+          "생산·설비·프로젝트 변화"
+        ],
+        "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+        "evidence_text": "주식등의대량보유상황보고서(일반)",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00124540",
-      "corp_name": "대우건설",
-      "stock_code": "047040",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261218800254",
+      "corp_code": "00102432",
+      "corp_name": "계룡건설산업",
+      "stock_code": "013580",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800900",
       "receipt_date": "20261218",
-      "filer_name": "대우건설",
+      "filer_name": "계룡건설산업",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800254",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800900",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -51,53 +52,52 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "01542062",
-      "corp_name": "클린에너지위탁관리부동산투자회사",
-      "stock_code": "",
-      "report_name": "감사보고서 (2026.09)",
-      "receipt_no": "20261218000093",
+      "corp_code": "00234227",
+      "corp_name": "유진로봇",
+      "stock_code": "056080",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218900902",
       "receipt_date": "20261218",
-      "filer_name": "이촌회계법인",
-      "remarks": "",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
+      "filer_name": "유진로봇",
+      "remarks": "코",
+      "industry_code": "MACHINERY",
+      "industry_name": "기계",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000093",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900902",
       "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "GOVERNANCE_ONLY",
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
         "matched_evidence": [
-          "감사보고서"
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
         ],
-        "missing_evidence": [
-          "생산·설비·프로젝트 변화"
-        ],
+        "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "감사보고서 (2026.09)",
+        "evidence_text": "단일판매ㆍ공급계약체결               코",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00164478",
-      "corp_name": "현대건설",
-      "stock_code": "000720",
+      "corp_code": "00234227",
+      "corp_name": "유진로봇",
+      "stock_code": "056080",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_no": "20261218000087",
+      "receipt_no": "20261218000444",
       "receipt_date": "20261218",
-      "filer_name": "이형석",
+      "filer_name": "시만",
       "remarks": "",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
+      "industry_code": "MACHINERY",
+      "industry_name": "기계",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000087",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000444",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "OWNERSHIP_ONLY",
@@ -115,18 +115,46 @@
       }
     },
     {
-      "corp_code": "00633835",
-      "corp_name": "HJ중공업",
-      "stock_code": "097230",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261218800212",
+      "corp_code": "00591441",
+      "corp_name": "어보브반도체",
+      "stock_code": "102120",
+      "report_name": "임시주주총회결과              ",
+      "receipt_no": "20261218900780",
       "receipt_date": "20261218",
-      "filer_name": "HJ중공업",
+      "filer_name": "어보브반도체",
+      "remarks": "코",
+      "industry_code": "SEMICONDUCTOR",
+      "industry_name": "반도체",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900780",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "임시주주총회결과              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01316245",
+      "corp_name": "효성중공업",
+      "stock_code": "298040",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800784",
+      "receipt_date": "20261218",
+      "filer_name": "효성중공업",
       "remarks": "유",
       "industry_code": "SHIPBUILDING",
       "industry_name": "조선",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800212",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800784",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -137,393 +165,36 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00164788",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_name": "주요사항보고서(자기주식처분결정)",
-      "receipt_no": "20261218000058",
+      "corp_code": "00136457",
+      "corp_name": "SH에너지화학",
+      "stock_code": "002360",
+      "report_name": "주식등의대량보유상황보고서(일반)",
+      "receipt_no": "20261218000379",
       "receipt_date": "20261218",
-      "filer_name": "현대모비스",
+      "filer_name": "대원엔비폴",
       "remarks": "",
-      "industry_code": "AUTOMOTIVE",
-      "industry_name": "자동차",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "주요사항보고서(자기주식처분결정)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
-      "receipt_no": "20261218000003",
-      "receipt_date": "20261218",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000003",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
-      "receipt_no": "20261218000006",
-      "receipt_date": "20261218",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000006",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
-      "receipt_no": "20261218000007",
-      "receipt_date": "20261218",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000007",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]투자설명서(집합투자증권)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00164788",
-      "corp_name": "현대모비스",
-      "stock_code": "012330",
-      "report_name": "[기재정정]주요사항보고서(회사분할결정)",
-      "receipt_no": "20261218000022",
-      "receipt_date": "20261218",
-      "filer_name": "현대모비스",
-      "remarks": "",
-      "industry_code": "AUTOMOTIVE",
-      "industry_name": "자동차",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "분할"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]주요사항보고서(회사분할결정)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00648721",
-      "corp_name": "SNT에너지",
-      "stock_code": "100840",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261218800093",
-      "receipt_date": "20261218",
-      "filer_name": "SNT에너지",
-      "remarks": "유",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800093",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
-      "receipt_no": "20261211000218",
-      "receipt_date": "20261211",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000218",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
-      "receipt_no": "20261211000221",
-      "receipt_date": "20261211",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000221",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체NYSE증권상장지수투자신탁(주식)(H))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00104500",
-      "corp_name": "KB자산운용",
-      "stock_code": "",
-      "report_name": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
-      "receipt_no": "20261211000223",
-      "receipt_date": "20261211",
-      "filer_name": "KB자산운용",
-      "remarks": "",
-      "industry_code": null,
-      "industry_name": null,
-      "manufacturing_relevant": false,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000223",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "NON_TARGET_ISSUER",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "대상 산업 공시 주체"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]일괄신고서(집합투자증권-신탁형)(KBRISE미국반도체인버스증권상장지수투자신탁(주식-파생형)(합성H))",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00131799",
-      "corp_name": "에스케이에코플랜트",
-      "stock_code": "",
-      "report_name": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
-      "receipt_no": "20261217000596",
-      "receipt_date": "20261217",
-      "filer_name": "에스케이에코플랜트",
-      "remarks": "",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000596",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
-        "matched_evidence": [],
-        "missing_evidence": [
-          "생산·프로젝트·설비 변화",
-          "철강 수요 연결 근거"
-        ],
-        "reevaluation_required": true,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00164478",
-      "corp_name": "현대건설",
-      "stock_code": "000720",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800822",
-      "receipt_date": "20261217",
-      "filer_name": "현대건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800822",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00115612",
-      "corp_name": "동부건설",
-      "stock_code": "005960",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800814",
-      "receipt_date": "20261217",
-      "filer_name": "동부건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800814",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00115612",
-      "corp_name": "동부건설",
-      "stock_code": "005960",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800810",
-      "receipt_date": "20261217",
-      "filer_name": "동부건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800810",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_no": "20261217000584",
-      "receipt_date": "20261217",
-      "filer_name": "김경훈",
-      "remarks": "",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000379",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "OWNERSHIP_ONLY",
         "matched_evidence": [
-          "임원ㆍ주요주주특정증권등소유상황보고서"
+          "주식등의대량보유상황보고서"
         ],
         "missing_evidence": [
           "생산·설비·프로젝트 변화"
         ],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "evidence_text": "주식등의대량보유상황보고서(일반)",
         "body_fetched": false,
         "reevaluated_at": null
       }
@@ -532,15 +203,15 @@
       "corp_code": "00153861",
       "corp_name": "태영건설",
       "stock_code": "009410",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800800",
-      "receipt_date": "20261217",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800709",
+      "receipt_date": "20261218",
       "filer_name": "태영건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800800",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800709",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -551,82 +222,24 @@
         "missing_evidence": [],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_no": "20261217000579",
-      "receipt_date": "20261217",
-      "filer_name": "이강욱",
-      "remarks": "",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
+      "corp_code": "00664011",
+      "corp_name": "반도종합건설",
+      "stock_code": "",
+      "report_name": "특수관계인으로부터자금차입",
+      "receipt_no": "20261218000353",
+      "receipt_date": "20261218",
+      "filer_name": "반도종합건설",
+      "remarks": "공",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "OWNERSHIP_ONLY",
-        "matched_evidence": [
-          "임원ㆍ주요주주특정증권등소유상황보고서"
-        ],
-        "missing_evidence": [
-          "생산·설비·프로젝트 변화"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "receipt_no": "20261217000575",
-      "receipt_date": "20261217",
-      "filer_name": "안현",
-      "remarks": "",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
-      "posco_relevance": {
-        "decision": "EXCLUDE",
-        "reason_code": "OWNERSHIP_ONLY",
-        "matched_evidence": [
-          "임원ㆍ주요주주특정증권등소유상황보고서"
-        ],
-        "missing_evidence": [
-          "생산·설비·프로젝트 변화"
-        ],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00299844",
-      "corp_name": "미래반도체",
-      "stock_code": "254490",
-      "report_name": "단기차입금감소결정(자율공시)              ",
-      "receipt_no": "20261217900795",
-      "receipt_date": "20261217",
-      "filer_name": "미래반도체",
-      "remarks": "코",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900795",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000353",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "FINANCING_PURPOSE_UNKNOWN",
@@ -644,24 +257,24 @@
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "단기차입금감소결정(자율공시)              ",
+        "evidence_text": "특수관계인으로부터자금차입",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "report_name": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "receipt_no": "20261217800724",
-      "receipt_date": "20261217",
-      "filer_name": "SK하이닉스",
-      "remarks": "유",
-      "industry_code": "SEMICONDUCTOR",
-      "industry_name": "반도체",
+      "corp_code": "00656492",
+      "corp_name": "반도건설",
+      "stock_code": "",
+      "report_name": "특수관계인에대한자금대여",
+      "receipt_no": "20261218000351",
+      "receipt_date": "20261218",
+      "filer_name": "반도건설",
+      "remarks": "공",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000351",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
@@ -672,24 +285,108 @@
         ],
         "reevaluation_required": true,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+        "evidence_text": "특수관계인에대한자금대여",
         "body_fetched": false,
         "reevaluated_at": null
       }
     },
     {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
+      "corp_code": "00217947",
+      "corp_name": "신세계건설",
+      "stock_code": "034300",
+      "report_name": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "receipt_no": "20261218000349",
+      "receipt_date": "20261218",
+      "filer_name": "신세계건설",
+      "remarks": "공",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000349",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00105466",
+      "corp_name": "KCC건설",
+      "stock_code": "021320",
       "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800685",
-      "receipt_date": "20261217",
-      "filer_name": "금호건설",
+      "receipt_no": "20261218900653",
+      "receipt_date": "20261218",
+      "filer_name": "KCC건설",
+      "remarks": "코",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900653",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               코",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00105466",
+      "corp_name": "KCC건설",
+      "stock_code": "021320",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "receipt_no": "20261218900548",
+      "receipt_date": "20261218",
+      "filer_name": "KCC건설",
+      "remarks": "코",
+      "industry_code": "CONSTRUCTION",
+      "industry_name": "건설",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900548",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자율공시)               코",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00164478",
+      "corp_name": "현대건설",
+      "stock_code": "000720",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800520",
+      "receipt_date": "20261218",
+      "filer_name": "현대건설",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800685",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800520",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -706,18 +403,130 @@
       }
     },
     {
-      "corp_code": "00153861",
-      "corp_name": "태영건설",
-      "stock_code": "009410",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800620",
-      "receipt_date": "20261217",
-      "filer_name": "태영건설",
+      "corp_code": "01557541",
+      "corp_name": "해드림에너지",
+      "stock_code": "0159C0",
+      "report_name": "본점소재지변경              ",
+      "receipt_no": "20261218600443",
+      "receipt_date": "20261218",
+      "filer_name": "해드림에너지",
+      "remarks": "넥",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218600443",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "본점소재지변경              ",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00137997",
+      "corp_name": "현대차증권",
+      "stock_code": "001500",
+      "report_name": "증권발행실적보고서",
+      "receipt_no": "20261218000193",
+      "receipt_date": "20261218",
+      "filer_name": "현대차증권",
+      "remarks": "",
+      "industry_code": "AUTOMOTIVE",
+      "industry_name": "자동차",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000193",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "증권발행실적보고서",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00102432",
+      "corp_name": "계룡건설산업",
+      "stock_code": "013580",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800393",
+      "receipt_date": "20261218",
+      "filer_name": "계룡건설산업",
       "remarks": "유",
       "industry_code": "CONSTRUCTION",
       "industry_name": "건설",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800620",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800393",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00164830",
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261218800383",
+      "receipt_date": "20261218",
+      "filer_name": "HD한국조선해양",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "01390344",
+      "corp_name": "HD현대중공업",
+      "stock_code": "329180",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261218800375",
+      "receipt_date": "20261218",
+      "filer_name": "HD현대중공업",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800375",
       "posco_relevance": {
         "decision": "KEEP_DATA",
         "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
@@ -734,118 +543,62 @@
       }
     },
     {
-      "corp_code": "01488320",
-      "corp_name": "필에너지",
-      "stock_code": "378340",
-      "report_name": "대표이사변경              ",
-      "receipt_no": "20261217900560",
-      "receipt_date": "20261217",
-      "filer_name": "필에너지",
-      "remarks": "코",
+      "corp_code": "00382834",
+      "corp_name": "한국남부발전",
+      "stock_code": "",
+      "report_name": "[기재정정]일괄신고서",
+      "receipt_no": "20261218000145",
+      "receipt_date": "20261218",
+      "filer_name": "한국남부발전",
+      "remarks": "",
       "industry_code": "ENERGY",
       "industry_name": "에너지",
       "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900560",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000145",
+      "posco_relevance": {
+        "decision": "EXCLUDE",
+        "reason_code": "PHYSICAL_CHANGE_NOT_FOUND",
+        "matched_evidence": [],
+        "missing_evidence": [
+          "생산·프로젝트·설비 변화",
+          "철강 수요 연결 근거"
+        ],
+        "reevaluation_required": true,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "[기재정정]일괄신고서",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
+      "corp_code": "00164788",
+      "corp_name": "현대모비스",
+      "stock_code": "012330",
+      "report_name": "[기재정정]주주총회소집결의              ",
+      "receipt_no": "20261218800355",
+      "receipt_date": "20261218",
+      "filer_name": "현대모비스",
+      "remarks": "유",
+      "industry_code": "AUTOMOTIVE",
+      "industry_name": "자동차",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800355",
       "posco_relevance": {
         "decision": "EXCLUDE",
         "reason_code": "GOVERNANCE_ONLY",
         "matched_evidence": [
-          "대표이사변경"
+          "주주총회소집"
         ],
         "missing_evidence": [
           "생산·설비·프로젝트 변화"
         ],
         "reevaluation_required": false,
         "evidence_source": "OpenDART list.json",
-        "evidence_text": "대표이사변경              ",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00146232",
-      "corp_name": "일성건설",
-      "stock_code": "013360",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800505",
-      "receipt_date": "20261217",
-      "filer_name": "일성건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800505",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "01515323",
-      "corp_name": "LG에너지솔루션",
-      "stock_code": "373220",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800476",
-      "receipt_date": "20261217",
-      "filer_name": "LG에너지솔루션",
-      "remarks": "유",
-      "industry_code": "ENERGY",
-      "industry_name": "에너지",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
-    },
-    {
-      "corp_code": "00633835",
-      "corp_name": "HJ중공업",
-      "stock_code": "097230",
-      "report_name": "단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261217800454",
-      "receipt_date": "20261217",
-      "filer_name": "HJ중공업",
-      "remarks": "유",
-      "industry_code": "SHIPBUILDING",
-      "industry_name": "조선",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800454",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "evidence_text": "[기재정정]주주총회소집결의              ",
         "body_fetched": false,
         "reevaluated_at": null
       }
     }
   ],
-  "evaluated_count": 30
+  "evaluated_count": 21
 }
