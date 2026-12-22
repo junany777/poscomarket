@@ -203,16 +203,16 @@
     }
   ],
   "total_count": 7,
-  "evaluated_count": 50,
+  "evaluated_count": 49,
   "kept_count": 7,
-  "excluded_count": 43,
+  "excluded_count": 42,
   "non_target_issuer_count": 4,
   "exclusion_reasons": {
-    "PHYSICAL_CHANGE_NOT_FOUND": 37,
+    "PHYSICAL_CHANGE_NOT_FOUND": 36,
     "NON_TARGET_ISSUER": 4,
     "OWNERSHIP_ONLY": 2
   },
-  "raw_total_count": 5925,
+  "raw_total_count": 5936,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,

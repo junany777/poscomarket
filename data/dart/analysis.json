@@ -10,8 +10,8 @@
   "posco_relevance_only": true,
   "summary": {
     "filtered_disclosures": 7,
-    "excluded_disclosures": 43,
-    "raw_disclosures": 5925,
+    "excluded_disclosures": 42,
+    "raw_disclosures": 5936,
     "industry_counts": {
       "AUTOMOTIVE": 0,
       "SHIPBUILDING": 2,
