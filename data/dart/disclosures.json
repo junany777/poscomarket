@@ -269,7 +269,7 @@
     "OWNERSHIP_ONLY": 7,
     "FINANCING_PURPOSE_UNKNOWN": 1
   },
-  "raw_total_count": 4405,
+  "raw_total_count": 3490,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -305,7 +305,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261217",
-    "end_de": "20261224"
+    "bgn_de": "20261218",
+    "end_de": "20261225"
   }
 }

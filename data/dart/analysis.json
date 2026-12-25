@@ -3,15 +3,15 @@
   "connected": true,
   "status": "CONNECTED",
   "period": {
-    "bgn_de": "20261217",
-    "end_de": "20261224"
+    "bgn_de": "20261218",
+    "end_de": "20261225"
   },
   "manufacturing_only": true,
   "posco_relevance_only": true,
   "summary": {
     "filtered_disclosures": 9,
     "excluded_disclosures": 15,
-    "raw_disclosures": 4405,
+    "raw_disclosures": 3490,
     "industry_counts": {
       "AUTOMOTIVE": 0,
       "SHIPBUILDING": 0,
