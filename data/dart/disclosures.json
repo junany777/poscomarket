@@ -6,6 +6,34 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
+      "corp_code": "00648721",
+      "corp_name": "SNT에너지",
+      "stock_code": "100840",
+      "report_name": "단일판매ㆍ공급계약체결              ",
+      "receipt_no": "20261228800037",
+      "receipt_date": "20261228",
+      "filer_name": "SNT에너지",
+      "remarks": "유",
+      "industry_code": "ENERGY",
+      "industry_name": "에너지",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800037",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00146232",
       "corp_name": "일성건설",
       "stock_code": "013360",
@@ -228,48 +256,20 @@
         "body_fetched": false,
         "reevaluated_at": null
       }
-    },
-    {
-      "corp_code": "00106313",
-      "corp_name": "금호건설",
-      "stock_code": "002990",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261224800328",
-      "receipt_date": "20261224",
-      "filer_name": "금호건설",
-      "remarks": "유",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800328",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               유",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
     }
   ],
   "total_count": 9,
-  "evaluated_count": 24,
+  "evaluated_count": 27,
   "kept_count": 9,
-  "excluded_count": 15,
+  "excluded_count": 18,
   "non_target_issuer_count": 0,
   "exclusion_reasons": {
+    "PHYSICAL_CHANGE_NOT_FOUND": 9,
+    "IR_CONTENT_MISSING": 1,
     "PHYSICAL_IMPACT_UNKNOWN": 1,
-    "PHYSICAL_CHANGE_NOT_FOUND": 6,
-    "OWNERSHIP_ONLY": 7,
-    "FINANCING_PURPOSE_UNKNOWN": 1
+    "OWNERSHIP_ONLY": 7
   },
-  "raw_total_count": 2775,
+  "raw_total_count": 2819,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -305,7 +305,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261220",
-    "end_de": "20261227"
+    "bgn_de": "20261221",
+    "end_de": "20261228"
   }
 }
