@@ -6,6 +6,34 @@
   "message": "POSCO 연관 공시를 조회했습니다.",
   "items": [
     {
+      "corp_code": "00163673",
+      "corp_name": "한진중공업홀딩스",
+      "stock_code": "003480",
+      "report_name": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "receipt_no": "20261229800127",
+      "receipt_date": "20261229",
+      "filer_name": "한진중공업홀딩스",
+      "remarks": "유",
+      "industry_code": "SHIPBUILDING",
+      "industry_name": "조선",
+      "manufacturing_relevant": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800127",
+      "posco_relevance": {
+        "decision": "KEEP_DATA",
+        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
+        "matched_evidence": [
+          "단일판매ㆍ공급계약체결",
+          "공급계약"
+        ],
+        "missing_evidence": [],
+        "reevaluation_required": false,
+        "evidence_source": "OpenDART list.json",
+        "evidence_text": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)               유",
+        "body_fetched": false,
+        "reevaluated_at": null
+      }
+    },
+    {
       "corp_code": "00115612",
       "corp_name": "동부건설",
       "stock_code": "005960",
@@ -199,34 +227,6 @@
         "body_fetched": false,
         "reevaluated_at": null
       }
-    },
-    {
-      "corp_code": "00105466",
-      "corp_name": "KCC건설",
-      "stock_code": "021320",
-      "report_name": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "receipt_no": "20261228900284",
-      "receipt_date": "20261228",
-      "filer_name": "KCC건설",
-      "remarks": "코",
-      "industry_code": "CONSTRUCTION",
-      "industry_name": "건설",
-      "manufacturing_relevant": true,
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900284",
-      "posco_relevance": {
-        "decision": "KEEP_DATA",
-        "reason_code": "STRATEGIC_PHYSICAL_CHANGE",
-        "matched_evidence": [
-          "단일판매ㆍ공급계약체결",
-          "공급계약"
-        ],
-        "missing_evidence": [],
-        "reevaluation_required": false,
-        "evidence_source": "OpenDART list.json",
-        "evidence_text": "[기재정정]단일판매ㆍ공급계약체결               코",
-        "body_fetched": false,
-        "reevaluated_at": null
-      }
     }
   ],
   "total_count": 8,
@@ -239,7 +239,7 @@
     "PHYSICAL_IMPACT_UNKNOWN": 1,
     "FINANCING_PURPOSE_UNKNOWN": 1
   },
-  "raw_total_count": 3479,
+  "raw_total_count": 3072,
   "page_no": 1,
   "page_count": 100,
   "manufacturing_only": true,
@@ -275,7 +275,7 @@
     }
   ],
   "period": {
-    "bgn_de": "20261221",
-    "end_de": "20261228"
+    "bgn_de": "20261222",
+    "end_de": "20261229"
   }
 }
